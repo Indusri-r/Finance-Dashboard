@@ -72,8 +72,3 @@ src/
 
 
 
-
----
-
-*Data persists in localStorage. Delete browser data to reset.*
-
